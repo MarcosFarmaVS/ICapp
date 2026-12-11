@@ -34,7 +34,7 @@ streamlit run app.py
 
 No Linux/macOS, ative o ambiente com `source .venv/bin/activate`.
 
-O app abre em <http://localhost:8501>.
+O app abre em <https://montecarloappic.streamlit.app>.
 
 ## Testes
 
